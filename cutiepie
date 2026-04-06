@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Theme Made By www.w3schools.com - No Copyright -->
+  <title>Giới Thiệu Bản Thân</title>
+  <link rel="icon" type="image/x-icon" href="c:\Users\Hoc vien\Downloads\Slay.ico">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <style>
+  body {
+    font: 20px Montserrat, sans-serif;
+    line-height: 1.8;
+    color: #f5f6f7;
+  }
+  p {font-size: 16px;}
+  .margin {margin-bottom: 45px;}
+  .bg-1 { 
+    background-color: #ffffff; /* Green */
+    color: #000000;
+  }
+  .bg-2 { 
+    background-color: #474e5d; /* Dark Blue */
+    color: #ffffff;
+  }
+  .bg-3 { 
+    background-color: #ffffff; /* White */
+    color: #555555;
+  }
+  .bg-4 { 
+    background-color: #2f2f2f; /* Black Gray */
+    color: #fff;
+  }
+  .container-fluid {
+    padding-top:10px;
+    padding-bottom: 50px;
+  }
+  .navbar {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border: 0;
+    border-radius: 0;
+    margin-bottom: 0;
+    font-size: 12px;
+    letter-spacing: 5px;
+  }
+  .navbar-nav  li a:hover {
+    color: #1abc9c !important;
+  }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-default">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>                        
+      </button>
+      <a class="navbar-brand" href="#">Me</a>
+    </div>
+    <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="#">WHO</a></li>
+        <li><a href="#">WHAT</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- First Container -->
+<div class="container-fluid bg-1 text-center">
+  <h3 class="margin">Who Am I?</h3>
+  <img src="d:\Me.png" class="img-circle" width="390" height="370"style="display:inline">
+  <h3>Am I an artis?</h3>
+</div>
+
+<!-- Second Container -->
+<div class="container-fluid bg-2 text-center">
+  <h3 class="margin">Về Tôi</h3>
+  <span front-size: 55px;></span>
+  <p>Chào mọi người, mình tên là Nguyễn Huỳnh Kim Ngân, là sinh viên ngành ngôn ngữ anh lớp DA25NNAC của Đại Học Trà Vinh, bạn có thể gọi mình bằng biệt danh là Eric, mình thích vẽ, chơi game, nghe nhạc, và mình chơi được một số loại nhạc cụ như guitar và sáo.
+  Mình có sở thích đặc biệt về nghệ thuật nói chung, nhưng không quá giỏi hoàn toàn về nó, nhưng vì mình nhận được khá nhiều sự ủng hộ từ bạn bè nên mình rất vui XD
+<div class="container-fluid bg-3 text-center">    
+  <h3 class="margin">Một Số Điểm Đặc Biệt Về Sở Thích Của Mình</h3><br>
+  <div class="row">
+    <div class="col-sm-4">
+      <p>Đây là tác phẩm của một họa sĩ người Thái tên là Kunus mà mình yêu thích, do đó mình đã lấy nó làm động lực để tiếp tục phát triển nét vẽ của bản thân</p>
+      <img src="d:\kunnus.jpg" class="img-responsive margin" style="width:100%" alt="Image">
+    </div>
+    <div class="col-sm-4"> 
+      <p>Đây là ban nhạc metal Ghost BC, ban nhạc đã giúp mình có niềm đam mê mới mẻ với âm nhạc, đặc biệt là về đàn guitar điện</p>
+      <img src="c:\Users\Hoc vien\Downloads\ghost2016.ppg" class="img-responsive margin" style="width:100%" alt="Image">
+    </div>
+    <div class="col-sm-4"> 
+      <p>Còn đây là một nhân vật yêu thích của mình trong tựa game bắn súng Call of Duty, nhân vật này đã luôn giúp mình duy trì sự yêu thích với thể loại game bắn súng thường không phải là gu của mình </p>
+      <img src="d:\konig.png" class="img-responsive margin" style="width:100%" alt="Image">
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="container-fluid bg-4 text-center">
+  <p>Bài Giới Thiệu Bản Thân Được Viết Bởi-Kim Ngân</a></p> 
+</footer>
+
+</body>
+</html>
